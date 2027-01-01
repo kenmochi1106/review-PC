@@ -272,91 +272,81 @@
   {
     "id": "ch7-q31",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "在KOH水溶液中进行水的电解，当析出2mol氢气时，需要通过的电量是____库。",
-    "options": ["386000", "385940", "193000", "772000"],
-    "answer": 0,
+    "answer": "386000",
     "explanation": "2H2O+2e→H2+2OH-，2 mol H2需4 mol e，Q=4×96500=386000 C。"
   },
   {
     "id": "ch7-q32",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "用铜电极电解 CuCl2的水溶液，在阳极上会发生的电极反应（z=2）为____",
-    "options": ["Cu → Cu2+ + 2e-", "2Cl- → Cl2 + 2e-", "2H2O → O2 + 4H+ + 4e-", "Cu2+ + 2e- → Cu"],
-    "answer": 0,
+    "answer": "Cu → Cu2+ + 2e-",
     "explanation": "铜作阳极，阳极发生氧化反应，铜溶解：Cu → Cu2+ + 2e-。"
   },
   {
     "id": "ch7-q33",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "已知标准压力下，25℃时电池反应 H2(g) + ½O2(g) = H2O(l) 的ΔrGmθ = -237 kJ/mol，则反应进度为2mol时，该原电池所能做的最大电功W' =____kJ。",
-    "options": ["-474", "474", "-237", "237"],
-    "answer": 0,
-    "explanation": "W'max = ΔrG = 2×(-237) = -474 kJ（体系对外做功为负值，按答案填-474）。"
+    "answer": "-474",
+    "explanation": "W'max = ΔrG = 2×(-237) = -474 kJ（体系对外做功为负值）。"
   },
   {
     "id": "ch7-q34",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "测得25℃时某浓度为0.02 mol/L的KCl溶液的电导率为0.2765 S·m-1，则该溶液的摩尔电导率Λm=____S·m^2·mol-1。（保留三位有效数字）",
-    "options": ["0.0138", "0.014", "0.138", "0.00138"],
-    "answer": 0,
+    "answer": "0.0138",
     "explanation": "Λm=κ/c=0.2765/(0.02×1000)=0.0138 S·m^2·mol-1。"
   },
   {
     "id": "ch7-q35",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "在10 mL 1 mol·L-1 KOH溶液中加入10 mL水，其电导率将____，摩尔电导率将____(填入增加、减小、不能确定)。",
-    "options": ["减小，增加", "增加，减小", "减小，减小", "增加，增加"],
-    "answer": 0,
+    "answer": ["减小", "增加"],
     "explanation": "稀释后单位体积离子数减少，κ减小；离子间作用减弱，Λm增加。"
   },
   {
     "id": "ch7-q36",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "在双液电池中不同电解质溶液间或不同浓度的同种电解质溶液的接界处存在____电势，通常采用加____的方法来减少或消除。",
-    "options": ["液体接界，盐桥", "接触，盐桥", "液体接界，导线", "扩散，琼脂"],
-    "answer": 0,
+    "answer": ["液体接界", "盐桥"],
     "explanation": "液接电势，加盐桥减少或消除。"
   },
   {
     "id": "ch7-q37",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "已知电极反应(1) Cu2+ + 2e- → Cu，E1θ=0.34V；(2) Cu2+ + e- → Cu+，E2θ=0.167V，则 Cu+ + e- → Cu 的标准电极电势E3θ为 ____V。",
-    "options": ["0.513", "0.173", "0.507", "0.340"],
-    "answer": 0,
+    "answer": "0.513",
     "explanation": "由2E1θ = E2θ + E3θ，得E3θ = 2×0.34 - 0.167 = 0.513 V。"
   },
   {
     "id": "ch7-q38",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "298 K时，已知标准电极电势Eθ(Cu2+/Cu)=0.340 V。当溶液中c(Cu2+)=0.001 mol·dm-3时，该电极的电极电势为 ____V（活度近似用浓度代替，结果保留三位有效数字）。",
-    "options": ["0.251", "0.340", "0.429", "0.311"],
-    "answer": 0,
+    "answer": "0.251",
     "explanation": "E=Eθ+0.0592/2 lg(0.001)=0.340-0.0888=0.251 V。"
   },
   {
     "id": "ch7-q39",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "已知标准电极电势Eθ(H+|H2)=0 V，Eθ(Zn2+|Zn)=-0.763 V，由这两个电极组成原电池时，电池的标准电动势Eθ(电池)=____V。",
-    "options": ["0.763", "-0.763", "0", "1.526"],
-    "answer": 0,
+    "answer": "0.763",
     "explanation": "Eθ(电池)=Eθ(+) - Eθ(-) = 0 - (-0.763) = 0.763 V。"
   },
   {
     "id": "ch7-q40",
     "chapter": "第七章 电化学",
-    "type": "single",
+    "type": "fill",
     "question": "已知25℃时Λm∞(HCl)=0.0426 S·m^2·mol-1，Λm∞(NaOH)=0.0248 S·m^2·mol-1，Λm∞(NaCl)=0.0126 S·m^2·mol-1，计算25℃时Λm∞(H2O)=____S·m^2·mol-1。",
-    "options": ["0.0548", "0.0300", "0.0800", "0.0180"],
-    "answer": 0,
+    "answer": "0.0548",
     "explanation": "Λm∞(H2O)=Λm∞(HCl)+Λm∞(NaOH)-Λm∞(NaCl)=0.0426+0.0248-0.0126=0.0548 S·m^2·mol-1。"
   }
 ]
