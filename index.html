@@ -85,17 +85,14 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
       <button class="btn btn-primary" id="startBtn" style="height:42px;">🚀 开始本轮练习</button>
     </div>
     <div class="import-row">
-      <input type="file" id="importJson" accept=".json" multiple style="display:none">
-      <button class="btn" id="importBtn">📂 追加导入题库 JSON</button>
-      <button class="btn btn-danger" id="clearBankBtn" style="padding:7px 18px;font-size:.85rem;">🗑️ 清空题库</button>
-      <span class="import-hint" id="importStatus">尚未导入题库</span>
+      <span class="import-hint" id="importStatus">⏳ 正在从 GitHub 加载题库…</span>
     </div>
   </div>
 
   <!-- 答题区 -->
   <div class="card" id="quizCard">
     <div id="questionArea">
-      <div class="empty-message">📂 请先导入题库，然后选择章节和题量，点「开始本轮练习」</div>
+      <div class="empty-message">📂 题库加载中…</div>
     </div>
     <div class="actions">
       <button class="btn" id="resetBtn">🔄 重置本轮</button>
@@ -117,7 +114,6 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
 
 <script>
 (function(){
-  // ---------- 状态 ----------
   let QUESTION_BANK = [];
   let roundQuestions = [];
   let roundIndex = -1;
@@ -125,15 +121,11 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
   let answeredCurrent = false;
   let wrongMap = new Map();
 
-  // ---------- DOM ----------
   const $ = id => document.getElementById(id);
   const chapterSelect = $('chapterSelect');
   const roundSizeInput = $('roundSize');
   const startBtn = $('startBtn');
-  const importBtn = $('importBtn');
-  const importJson = $('importJson');
   const importStatus = $('importStatus');
-  const clearBankBtn = $('clearBankBtn');
   const questionArea = $('questionArea');
   const nextBtn = $('nextBtn');
   const resetBtn = $('resetBtn');
@@ -144,7 +136,6 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
   const wrongBankCountSpan = $('wrongBankCount');
   const clearWrongBtn = $('clearWrongBtn');
 
-  // ---------- 工具 ----------
   function shuffle(arr){
     const a = arr.slice();
     for(let i=a.length-1;i>0;i--){
@@ -174,9 +165,8 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     if(cur && (cur === '__all__' || chapters.has(cur))) chapterSelect.value = cur;
   }
 
-  // ---------- 开始本轮 ----------
   function startRound(){
-    if(QUESTION_BANK.length === 0){ alert('请先导入题库'); return; }
+    if(QUESTION_BANK.length === 0){ alert('题库还没加载好，请稍等'); return; }
     const chapter = chapterSelect.value;
     let pool = QUESTION_BANK;
     if(chapter !== '__all__'){
@@ -193,7 +183,6 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     updateStats();
   }
 
-  // ---------- 渲染题目（支持图片选项） ----------
   function renderQuestion(q){
     currentQuestion = q;
     answeredCurrent = false;
@@ -201,11 +190,9 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
 
     const optionsHtml = q.options.map((opt, idx) => {
       const letter = String.fromCharCode(65 + idx);
-      // 选项图片（如果JSON里有optionImages且该索引有值）
       let imgHtml = '';
       if (q.optionImages && q.optionImages[idx]) {
-        imgHtml = `<img src="${q.optionImages[idx]}" class="option-image" alt="选项${letter}图"
-          onerror="this.style.display='none'">`;
+        imgHtml = `<img src="${q.optionImages[idx]}" class="option-image" alt="选项${letter}图" onerror="this.style.display='none'">`;
       }
       return `<div class="option" data-opt-index="${idx}">
         <input type="radio" name="question-option" value="${idx}" id="opt-${idx}">
@@ -217,7 +204,6 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     }).join('');
 
     const chapterBadge = q.chapter ? `<span class="chapter-badge">${q.chapter}</span>` : '';
-    // 题干图片（可选）
     const qImg = q.questionImage
       ? `<img src="${q.questionImage}" class="question-image" alt="题干图" onerror="this.style.display='none'">`
       : '';
@@ -247,7 +233,6 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     updateStats();
   }
 
-  // ---------- 提交答案 ----------
   function submitAnswer(selectedIndex, q){
     if(answeredCurrent) return;
     answeredCurrent = true;
@@ -281,7 +266,6 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     renderWrongBank();
   }
 
-  // ---------- 错题库 ----------
   function addToWrongBank(question, selectedIndex){
     const qId = question.id;
     if(wrongMap.has(qId)){
@@ -290,7 +274,7 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
       r.lastSelected = selectedIndex;
     } else {
       wrongMap.set(qId, {
-        question: JSON.parse(JSON.stringify(question)), // 深拷贝，保留optionImages
+        question: JSON.parse(JSON.stringify(question)),
         wrongCount: 1,
         lastSelected: selectedIndex
       });
@@ -339,87 +323,40 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     }
   }
 
-  // ---------- 追加导入题库 ----------
-  function handleFiles(fileList){
-    if(!fileList || fileList.length === 0) return;
-    let pending = fileList.length;
-    let addedTotal = 0;
-    let errors = [];
-
-    Array.from(fileList).forEach(file => {
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        try {
-          const data = JSON.parse(e.target.result);
-          if(!Array.isArray(data)) throw new Error(`${file.name} 不是JSON数组`);
-          data.forEach((q, i) => {
-            if(!q.id || !q.question || !Array.isArray(q.options) || q.answer === undefined){
-              throw new Error(`${file.name} 第${i+1}题格式不完整`);
-            }
-          });
-          const existingIds = new Set(QUESTION_BANK.map(q => q.id));
-          data.forEach(q => {
-            let newId = q.id;
-            let n = 1;
-            while(existingIds.has(newId)){
-              newId = q.id + '-' + n;
-              n++;
-            }
-            existingIds.add(newId);
-            QUESTION_BANK.push({ ...q, id: newId, options: [...q.options] });
-            addedTotal++;
-          });
-        } catch(err){
-          errors.push(`${file.name}: ${err.message}`);
-        } finally {
-          pending--;
-          if(pending === 0){
-            refreshChapterOptions();
-            updateStats();
-            if(errors.length > 0){
-              importStatus.textContent = `⚠️ 部分导入：${errors.join('; ')}`;
-              importStatus.style.color = '#f59e0b';
-            } else {
-              importStatus.textContent = `✅ 已追加 ${addedTotal} 道题，当前题库共 ${QUESTION_BANK.length} 题`;
-              importStatus.style.color = '#10b981';
-            }
-            if(QUESTION_BANK.length > 0 && roundQuestions.length === 0){
-              questionArea.innerHTML = `<div class="empty-message">✅ 题库已导入（共 ${QUESTION_BANK.length} 题），选择章节和题量，点「开始本轮练习」</div>`;
-            }
-          }
+  // ========== 自动从 questions/ 加载所有 JSON ==========
+  async function loadQuestionBank() {
+    const files = ['ch1.json','ch2.json','ch3.json','ch4.json','ch5.json','ch6.json','ch7.json','ch8.json','ch9.json'];
+    let all = [];
+    let loaded = [];
+    for (const f of files) {
+      try {
+        const res = await fetch('./questions/' + f);
+        if (!res.ok) throw new Error(res.status);
+        const data = await res.json();
+        if (Array.isArray(data)) {
+          all = all.concat(data);
+          loaded.push(f);
         }
-      };
-      reader.readAsText(file, 'utf-8');
-    });
-  }
-
-  function clearBank(){
-    if(QUESTION_BANK.length === 0) return;
-    if(confirm('确定清空整个题库吗？错题记录也会一并清空。')){
-      QUESTION_BANK = [];
-      roundQuestions = [];
-      roundIndex = -1;
-      currentQuestion = null;
-      answeredCurrent = false;
-      wrongMap.clear();
-      refreshChapterOptions();
-      updateStats();
-      renderWrongBank();
-      importStatus.textContent = '尚未导入题库';
-      importStatus.style.color = '#64748b';
-      questionArea.innerHTML = `<div class="empty-message">📂 请先导入题库，然后选择章节和题量，点「开始本轮练习」</div>`;
-      nextBtn.disabled = true;
+      } catch (e) {
+        console.warn('加载失败:', f, e);
+      }
     }
+    QUESTION_BANK = all;
+    if (all.length === 0) {
+      importStatus.textContent = '❌ 题库加载失败，请检查 questions/ 文件夹和文件名';
+      importStatus.style.color = '#ef4444';
+      questionArea.innerHTML = `<div class="empty-message">❌ 题库加载失败。请确认仓库里有 questions/ch1.json ~ ch9.json</div>`;
+      return;
+    }
+    importStatus.textContent = `✅ 已加载 ${all.length} 道题（${loaded.length} 个文件）`;
+    importStatus.style.color = '#10b981';
+    refreshChapterOptions();
+    updateStats();
+    renderWrongBank();
+    questionArea.innerHTML = `<div class="empty-message">✅ 题库已就绪（共 ${all.length} 题），选择章节和题量，点「开始本轮练习」</div>`;
   }
 
-  // ---------- 事件 ----------
   startBtn.addEventListener('click', startRound);
-  importBtn.addEventListener('click', () => importJson.click());
-  importJson.addEventListener('change', (e) => {
-    handleFiles(e.target.files);
-    importJson.value = '';
-  });
-  clearBankBtn.addEventListener('click', clearBank);
   nextBtn.addEventListener('click', () => {
     if(nextBtn.disabled) return;
     if(roundIndex + 1 >= roundQuestions.length){
@@ -437,8 +374,8 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
   });
   clearWrongBtn.addEventListener('click', clearWrongBank);
 
-  // ---------- 启动 ----------
   updateStats();
+  loadQuestionBank();
 })();
 </script>
 </body>
