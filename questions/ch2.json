@@ -227,91 +227,81 @@
   {
     "id": "ch2-q26",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "理想气体在绝热下自由膨胀，ΔU____0，ΔH____0，W____0 (填 >、< 或 = 符号)。",
-    "options": ["= , = , =", "= , = , <", "> , > , =", "< , < , ="],
-    "answer": 0,
+    "answer": ["=", "=", "="],
     "explanation": "绝热自由膨胀：Q=0，W=0，ΔU=0；理想气体ΔH=0，故三个都填 =。"
   },
   {
     "id": "ch2-q27",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "根据燃烧焓定义，H元素的燃烧产物为____，N元素的燃烧产物为____。",
-    "options": ["H2O(l)，N2(g)", "H2O(g)，N2(g)", "H2O(l)，NO2(g)", "H2O(g)，NO2(g)"],
-    "answer": 0,
+    "answer": ["H2O(l)", "N2(g)"],
     "explanation": "燃烧焓定义中，H的燃烧产物为液态水H2O(l)，N的燃烧产物为N2(g)。"
   },
   {
     "id": "ch2-q28",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "理想气体在绝热反抗恒外压膨胀，ΔU____0，ΔH____0，W____0 (填 >、< 或 = 符号)。",
-    "options": ["< , < , <", "< , < , >", "= , = , =", "> , > , >"],
-    "answer": 0,
-    "explanation": "绝热膨胀对外做功：W<0，Q=0，ΔU=W<0；理想气体ΔH = ΔU + Δ(pV)，膨胀后pV减小，ΔH<0，故三个都填 <。"
+    "answer": ["<", "<", "<"],
+    "explanation": "绝热膨胀对外做功：W<0，Q=0，ΔU=W<0；理想气体ΔH=ΔU+Δ(pV)，膨胀后pV减小，ΔH<0，故三个都填 <。"
   },
   {
     "id": "ch2-q29",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "理想气体的Cp,m和Cv,m的关系为: Cp,m − Cv,m=____。",
-    "options": ["R", "2R", "0", "RT"],
-    "answer": 0,
+    "answer": "R",
     "explanation": "理想气体 Cp,m - CV,m = R。"
   },
   {
     "id": "ch2-q30",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "理想气体在恒温下向真空膨胀，ΔU____0，ΔH____0，W____0，Q____0 (填 >、< 或 = 符号)。",
-    "options": ["= , = , = , =", "= , = , < , >", "< , < , = , =", "> , > , < , >"],
-    "answer": 0,
+    "answer": ["=", "=", "=", "="],
     "explanation": "恒温真空膨胀：Q=0，W=0，ΔU=0，ΔH=0，四个都填 =。"
   },
   {
     "id": "ch2-q31",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "焦耳实验结果说明理想气体的热力学能只是____的函数。",
-    "options": ["温度", "压力", "体积", "物质的量"],
-    "answer": 0,
+    "answer": "温度",
     "explanation": "焦耳实验表明理想气体的热力学能只是温度的函数。"
   },
   {
     "id": "ch2-q32",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "焓的定义式为____。",
-    "options": ["H=U+pV", "H=U-pV", "H=U+p/V", "H=U·pV"],
-    "answer": 0,
+    "answer": "H=U+pV",
     "explanation": "焓的定义式为 H = U + pV。"
   },
   {
     "id": "ch2-q33",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "理想气体恒温可逆压缩过程中，ΔU____0，ΔH____0，W____0，Q____0(填 >、< 或 = 符号)。",
-    "options": ["= , = , > , <", "= , = , < , >", "> , > , > , <", "< , < , < , >"],
-    "answer": 0,
+    "answer": ["=", "=", ">", "<"],
     "explanation": "恒温可逆压缩：ΔU=0，ΔH=0；环境对体系做功 W>0；体系放热 Q<0。"
   },
   {
     "id": "ch2-q34",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "已知水在100 ℃、101.325 kPa下的摩尔蒸发焓为40.668 kJ·mol-1，则1 mol水由100 ℃、101.325 kPa的始态，恒温下向真空蒸发为101.325 kPa末态，ΔH=____kJ，Q=____kJ。（答案保留3位小数）",
-    "options": ["40.668，37.566", "37.566，40.668", "40.668，40.668", "37.566，37.566"],
-    "answer": 0,
+    "answer": ["40.668", "37.566"],
     "explanation": "ΔH = 40.668 kJ（状态函数，与途径无关）；向真空蒸发W=0，Q=ΔU=ΔH-Δ(pV)=40.668-1×8.314×373.15/1000≈37.566 kJ。"
   },
   {
     "id": "ch2-q35",
     "chapter": "第二章 热力学第一定律",
-    "type": "single",
+    "type": "fill",
     "question": "2 mol理想气体，在298 K下由400 kPa恒温可逆膨胀至200 kPa，则过程的W = ____J。（答案保留整数）",
-    "options": ["-3435", "3435", "-1718", "1718"],
-    "answer": 0,
+    "answer": "-3435",
     "explanation": "W = -nRT·ln(V2/V1) = -nRT·ln(p1/p2) = -2×8.314×298×ln(400/200) ≈ -3435 J。"
   }
 ]
