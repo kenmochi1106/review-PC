@@ -227,91 +227,81 @@
   {
     "id": "ch5-q26",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "分解反应 A(s) ⇌ 2B(g) + C(g) 在某温度时的平衡总压是pθ，则在该温度下标准平衡常数Kθ = ____。",
-    "options": ["4/27", "1/4", "1/27", "8/27"],
-    "answer": 0,
+    "answer": "4/27",
     "explanation": "设B分压2x，C分压x，总压3x=pθ，x=pθ/3；Kθ = (2x/pθ)^2·(x/pθ) = (2/3)^2·(1/3) = 4/27。"
   },
   {
     "id": "ch5-q27",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "某化学反应ΔrGmθ(298K) < 0，ΔrHmθ(298K) > 0，ΔrSmθ = 0，则该反应的标准平衡常数Kθ ____ 1(填＞、=或＜)。",
-    "options": [">", "=", "<", "不确定"],
-    "answer": 0,
+    "answer": ">",
     "explanation": "ΔrGmθ = -RTlnKθ < 0，故 Kθ > 1。"
   },
   {
     "id": "ch5-q28",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "298.15 K时，反应 CuSO4·5H2O(s) ⇌ CuSO4(s) + 5H2O(g) 的Kθ = 10^-5，则此时平衡的水蒸气的分压力为____kPa。",
-    "options": ["10", "1", "100", "0.1"],
-    "answer": 0,
+    "answer": "10",
     "explanation": "Kθ = (pH2O/pθ)^5 = 10^-5，故 pH2O/pθ = 10^-1，pH2O = 10 kPa。"
   },
   {
     "id": "ch5-q29",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "已知下列反应的平衡常数：H2(g) + S(s) ⇌ H2S(g) 为K1；S(s) + O2(g) ⇌ SO2(g) 为K2。则反应 H2(g) + SO2(g) ⇌ O2(g) + H2S(g) 的平衡常数为____。",
-    "options": ["K1/K2", "K1·K2", "K1+K2", "K1-K2"],
-    "answer": 0,
+    "answer": "K1/K2",
     "explanation": "目标反应 = 反应1 - 反应2，K = K1/K2。"
   },
   {
     "id": "ch5-q30",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "对于任何一个化学变化，影响标准平衡常数数值的因素是____。",
-    "options": ["温度", "压力", "浓度", "催化剂"],
-    "answer": 0,
+    "answer": "温度",
     "explanation": "标准平衡常数仅是温度的函数。"
   },
   {
     "id": "ch5-q31",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "900°C时氧化铜在密闭的抽空容器中分解，反应为：2CuO(s) ⇌ Cu2O(s) + 1/2O2(g)，测得平衡时氧气的压力为1.672 kPa，则其平衡常数Kθ为____。",
-    "options": ["0.129", "0.0167", "0.258", "1.672"],
-    "answer": 0,
+    "answer": "0.129",
     "explanation": "Kθ = (pO2/pθ)^(1/2) = (1.672/100)^(1/2) ≈ 0.129。"
   },
   {
     "id": "ch5-q32",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "在温度T时将NH4HS(s)置于抽空的容器中，当反应 NH4HS(s) ⇌ NH3(g) + H2S(g) 达到平衡时，测得总压力为pθ，则反应的标准平衡常数Kθ = ____。",
-    "options": ["0.25", "0.5", "1", "0.125"],
-    "answer": 0,
+    "answer": "0.25",
     "explanation": "pNH3 = pH2S = pθ/2，Kθ = (1/2)(1/2) = 0.25。"
   },
   {
     "id": "ch5-q33",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "已知在1395 K时下列反应的标准平衡常数分别为：1. 2H2O(g) ⇌ 2H2(g) + O2(g)，K1θ；2. 2CO2(g) ⇌ 2CO(g) + O2(g)，K2θ。则反应(3) CO2(g) + H2(g) ⇌ H2O(g) + CO(g) 的标准平衡常数K3θ为____。",
-    "options": ["(K2θ/K1θ)^(1/2)", "K1θ/K2θ", "K2θ/K1θ", "(K1θ/K2θ)^(1/2)"],
-    "answer": 0,
+    "answer": "(K2θ/K1θ)^(1/2)",
     "explanation": "反应(3) = (反应2 - 反应1)/2，故 K3θ = (K2θ/K1θ)^(1/2)。"
   },
   {
     "id": "ch5-q34",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "已知反应 C(石墨) + H2O(g) ⇌ H2(g) + CO(g) 在1000 K及1200 K时的Kθ分别为2.505和38.08。由此可知该反应的ΔrHm ____ 0(填大于、小于或等于)。",
-    "options": ["大于", "小于", "等于", "不确定"],
-    "answer": 0,
+    "answer": "大于",
     "explanation": "温度升高Kθ增大，说明反应吸热，ΔrHm > 0。"
   },
   {
     "id": "ch5-q35",
     "chapter": "第五章 化学平衡",
-    "type": "single",
+    "type": "fill",
     "question": "在温度为T时将NH4HS(s)置于抽空的容器中，当反应 NH4HS(s) ⇌ NH3(g) + H2S(g) 达到平衡，测得总压力为p，则反应的标准平衡常数Kθ = ____。",
-    "options": ["(1/4)(p/pθ)^2", "(1/2)(p/pθ)", "(p/pθ)^2", "(1/4)(p/pθ)"],
-    "answer": 0,
+    "answer": "(1/4)(p/pθ)^2",
     "explanation": "pNH3 = pH2S = p/2，Kθ = (p/2pθ)(p/2pθ) = (1/4)(p/pθ)^2。"
   }
 ]
