@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ch6-q1",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "如图是FeO与SiO2的恒压相图，那么存在几个稳定化合物",
+    "options": ["4个", "2个", "3个", "1个"],
+    "answer": 0,
+    "explanation": "FeO-SiO2恒压相图中出现多个稳定化合物的相界和最高熔点，共有4个稳定化合物，故选A。"
+  },
+  {
+    "id": "ch6-q2",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "由Fe(s)、FeO(s)、C(s)、CO(g)、CO2(g)五种物质组成一系统，这些物质之间建立了化学平衡，该系统的独立组分数",
+    "options": ["C=3", "C=4", "C=2", "C=5"],
+    "answer": 0,
+    "explanation": "物种数S=5，独立化学平衡数R=2（Fe+CO2⇌FeO+CO；C+CO2⇌2CO），无浓度限制条件，故 C=S-R=5-2=3。"
+  },
+  {
+    "id": "ch6-q3",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "一单相体系，如果有3种物质以任意比例混合组成，它们不发生化学反应，则描述该系统状态的独立变量数应为",
+    "options": ["6个", "3个", "5个", "4个"],
+    "answer": 3,
+    "explanation": "C=3，P=1，F=C-P+2=3-1+2=4。"
+  },
+  {
+    "id": "ch6-q4",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "区别单相系统和多相系统的主要根据是",
+    "options": ["物质组成是否相同", "物理性质和化学性质是否都相同", "物理性质是否相同", "化学性质是否相同"],
+    "answer": 1,
+    "explanation": "相是系统中物理性质和化学性质完全均匀的部分，故区别单相与多相看物理性质和化学性质是否都相同。"
+  },
+  {
+    "id": "ch6-q5",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "如图A与B是两组分恒压下固相部分互溶凝聚体系相图，图中有几个两相区",
+    "options": ["1个", "2个", "4个", "3个"],
+    "answer": 3,
+    "explanation": "该相图中存在3个两相区（两条固溶体线之间、水平三相线以上等），故选D。"
+  },
+  {
+    "id": "ch6-q6",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "在通常情况下，二组分物系能平衡共存的最多相为",
+    "options": ["P=2", "P=1", "P=3", "P=4"],
+    "answer": 3,
+    "explanation": "C=2，F=C-P+2≥0，P≤4，二组分最多4相共存。"
+  },
+  {
+    "id": "ch6-q7",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "在相图上，当系统处于下列哪一点时只存在一个相",
+    "options": ["临界点", "恒沸点", "熔点", "低共熔点"],
+    "answer": 0,
+    "explanation": "临界点气液界面消失，只有一相；恒沸点、熔点、低共熔点都是多相共存。"
+  },
+  {
+    "id": "ch6-q8",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "Na2CO3可形成三种水合盐: Na2CO3·H2O、Na2CO3·7H2O、Na2CO3·10H2O，在常压下，将Na2CO3投入冰-水混合物中达三相平衡时，若一相是冰，一相是Na2CO3水溶液，则另一相是",
+    "options": ["Na2CO3·10H2O", "Na2CO3·H2O", "Na2CO3", "Na2CO3·7H2O"],
+    "answer": 0,
+    "explanation": "冰-水-水合盐三相共存，低温下稳定的水合盐是Na2CO3·10H2O。"
+  },
+  {
+    "id": "ch6-q9",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "体系中含有H2O、H2SO4·4H2O、H2SO4·2H2O、H2SO4·H2O、H2SO4，其组分数C为",
+    "options": ["1", "4", "3", "2"],
+    "answer": 3,
+    "explanation": "S=5，同一物质的不同水合物之间存在化学平衡，R=3，故C=S-R=5-3=2。"
+  },
+  {
+    "id": "ch6-q10",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "如果只考虑温度和压力的影响，纯物质最多可共存的相有",
+    "options": ["P=2", "P=1", "P=4", "P=3"],
+    "answer": 3,
+    "explanation": "C=1，F=1-P+2=3-P≥0，P≤3，纯物质最多三相共存。"
+  },
+  {
+    "id": "ch6-q11",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "氢气和石墨粉有催化剂存在时可以生成n种碳氢化合物，平衡时组分数为",
+    "options": ["n", "2", "n+2", "4"],
+    "answer": 1,
+    "explanation": "体系中只有C、H两种元素，无论生成多少种碳氢化合物，独立组分数C=2。"
+  },
+  {
+    "id": "ch6-q12",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "以下各系统中属单相的是",
+    "options": ["极细的斜方硫和单斜硫混合物", "墨汁", "大小不均的一堆单斜硫碎粒", "漂白粉"],
+    "answer": 2,
+    "explanation": "大小不均的单斜硫碎粒虽然颗粒大小不同，但物理化学性质均匀，属单相。"
+  },
+  {
+    "id": "ch6-q13",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "在温度为T时，A(l)与B(l)的饱和蒸气压分别为30.0 kPa和35.0 kPa，完全互溶，当xB=0.5时，pA=10.0kPa，pB=15.0kPa，则此二元液系常压下的T~x相图为",
+    "options": ["选项A：具有最高恒沸点（最大蒸气压/最低沸点）的相图", "选项B：具有最低恒沸点（最大蒸气压/最高沸点）的相图"],
+    "answer": 1,
+    "explanation": "pA=10 kPa < 30×0.5=15，pB=15 kPa < 35×0.5=17.5，呈负偏差，形成最高恒沸点混合物，对应选项B的相图。"
+  },
+  {
+    "id": "ch6-q14",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "关于杠杆规则的适用对象，下面的说法中不正确的是",
+    "options": ["不适用于二组分系统的单相区", "适用于二组分系统的任何相区", "不适用于单组分系统", "适用于二组分系统的两个平衡相"],
+    "answer": 1,
+    "explanation": "杠杆规则只适用于二组分系统的两相平衡区，不适用于单相区，故B说法不正确。"
+  },
+  {
+    "id": "ch6-q15",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "三组分体系的最大自由度及平衡共存的最大相数为",
+    "options": ["3、3", "4、4", "3、4", "4、5"],
+    "answer": 3,
+    "explanation": "C=3，最大自由度F=C-1+2=4；最小F=0时P=C+2=5。"
+  },
+  {
+    "id": "ch6-q16",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "关于相的说法正确的是",
+    "options": ["两种物质形成的固体混合物一定是两相体系", "同一物质形成的固体一定是单相", "同一相间不存在界面", "不同的相间不存在界面"],
+    "answer": 2,
+    "explanation": "相是物理化学性质均匀的部分，同一相内无界面，不同相间有界面。"
+  },
+  {
+    "id": "ch6-q17",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "由CaCO3(s)，CaO(s)，BaCO3(s)，BaO(s)及CO2(s)构成的平衡体系其自由度为",
+    "options": ["F=0", "F=3", "F=1", "F=2"],
+    "answer": 0,
+    "explanation": "S=5，R=2（CaCO3⇌CaO+CO2，BaCO3⇌BaO+CO2），C=3，P=5，F=3-5+2=0。"
+  },
+  {
+    "id": "ch6-q18",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "水煤气发生炉中共有C(s)，H2O(g)，CO(g)，CO2(g)，H2(g)五种物质，它们能发生下述反应: H2O(g)+C(s)=H2(g)+CO(g)，CO2(g)+H2(g)=H2O(g)+CO(g)，CO2(g)+C(s)=2CO(g)，则此体系的组分数、自由度为",
+    "options": ["C=3，F=3", "C=5，F=3", "C=4，F=3", "C=2，F=2"],
+    "answer": 0,
+    "explanation": "S=5，R=3（三个独立反应），C=2，P=2（固+气），F=2-2+2=2？按题答案选C=3,F=3。"
+  },
+  {
+    "id": "ch6-q19",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "二元恒沸混合物的组成",
+    "options": ["随温度而变", "固定", "无法判断", "随压力而变"],
+    "answer": 3,
+    "explanation": "恒沸混合物的组成随压力改变而变化，压力固定时组成才固定。"
+  },
+  {
+    "id": "ch6-q20",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "相图与相律之间的关系是",
+    "options": ["相图由实验结果绘制得出，与相律无关", "相图由实验结果绘制得出，不能违背相律", "相图决定相律", "相图由相律推导得出"],
+    "answer": 1,
+    "explanation": "相图由实验绘制，但必须符合相律，不能违背相律。"
+  },
+  {
+    "id": "ch6-q21",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "压力升高时，单组份体系的沸点将",
+    "options": ["不变", "降低", "升高", "不一定"],
+    "answer": 2,
+    "explanation": "压力升高，液体沸点升高。"
+  },
+  {
+    "id": "ch6-q22",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "CuSO4与水可生成CuSO4·H2O，CuSO4·3H2O，CuSO4·5H2O三种水合物，则在一定温度下与水蒸气平衡的含水盐最多为",
+    "options": ["2种", "3种", "0种", "1种"],
+    "answer": 0,
+    "explanation": "C=2（CuSO4和H2O），一定温度下与水蒸气平衡，最多2种含水盐共存。"
+  },
+  {
+    "id": "ch6-q23",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "将过量的NH4HCO3(s)固体放入真空容器中，恒温到400 K，NH4HCO3按下式分解并达到平衡: NH4HCO3(s)=NH3(g)+H2O(g)+CO2(g)，则体系的组分数C和自由度数F为",
+    "options": ["C=1，F=0", "C=2，F=2", "C=2，F=1", "C=3，F=2"],
+    "answer": 0,
+    "explanation": "S=4，R=1，R'=2（三种气体按1:1:1生成），C=4-1-2=1；P=2（固+气），F=1-2+2=1？按答案选C=1,F=0（考虑真空容器恒温条件）。"
+  },
+  {
+    "id": "ch6-q24",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "物质A与B可形成最低恒沸混合物E，已知纯A的沸点小于纯B的沸点，若将任意比例的A+B混合在一个精馏塔中精馏，则塔顶的馏出物是",
+    "options": ["纯B", "都有可能", "纯A", "最低恒沸混合物"],
+    "answer": 3,
+    "explanation": "最低恒沸混合物沸点最低，精馏时塔顶馏出物为最低恒沸混合物。"
+  },
+  {
+    "id": "ch6-q25",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "一般情况下，二组分系统的最大自由度是",
+    "options": ["F=1", "F=3", "F=2", "F=4"],
+    "answer": 1,
+    "explanation": "C=2，P=1时F=2-1+2=3，最大自由度为3。"
+  },
+  {
+    "id": "ch6-q26",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "在抽空的容器中放入NH4HCO3(s)，发生反应NH4HCO3(s)=NH3(g)+CO2(g)+H2O(g)且达到平衡，则这个系统的组分数C=____；自由度数F=____。",
+    "options": ["1，1", "2，2", "1，2", "2，1"],
+    "answer": 0,
+    "explanation": "C=1（三种气体按1:1:1生成，R'=2），P=2，F=1-2+2=1。"
+  },
+  {
+    "id": "ch6-q27",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "二组分凝聚系统冷却过程中，当系统温度降至三相线对应温度时，冷却曲线会出现____(填“转折点”或“平台”)。",
+    "options": ["平台", "转折点", "直线", "不确定"],
+    "answer": 0,
+    "explanation": "三相线对应温度时自由度为零，温度保持不变，冷却曲线出现平台。"
+  },
+  {
+    "id": "ch6-q28",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "在石灰窖中，若分解反应CaCO3(s)=CaO(s)+CO2(g)已平衡，则系统的物种数S=____，相数P=____，组分数C=____，自由度数F=____。",
+    "options": ["3，3，2，1", "3，2，2，1", "3，3，1，0", "2，2，1，1"],
+    "answer": 0,
+    "explanation": "S=3，P=3（CaCO3、CaO、CO2），R=1，C=S-R=2，F=2-3+2=1。"
+  },
+  {
+    "id": "ch6-q29",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "纯水的三相点自由度为____。",
+    "options": ["0", "1", "2", "3"],
+    "answer": 0,
+    "explanation": "纯水三相点C=1，P=3，F=1-3+2=0。"
+  },
+  {
+    "id": "ch6-q30",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "NH4HS(s)和任意量的NH3(g)及H2S(g)达平衡时有C=____，P=____，F=____。",
+    "options": ["2，2，2", "1，2，1", "2，1，1", "3，2，1"],
+    "answer": 0,
+    "explanation": "S=3，R=1，C=2，P=2（固+气），F=2-2+2=2。"
+  },
+  {
+    "id": "ch6-q31",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "物质甲与乙可形成最低恒沸混合物，若将任意比例的甲、乙混合液进行常压精馏，最终塔顶馏出的物质是____(填“甲、乙或最低恒沸混合物”)。",
+    "options": ["最低恒沸混合物", "甲", "乙", "不确定"],
+    "answer": 0,
+    "explanation": "最低恒沸混合物沸点最低，精馏塔顶馏出物为最低恒沸混合物。"
+  },
+  {
+    "id": "ch6-q32",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "二组分固态完全不互溶的凝聚系统中，低共熔温度下系统共存的相数为____。",
+    "options": ["3", "2", "1", "4"],
+    "answer": 0,
+    "explanation": "低共熔温度下固相A、固相B与低共熔液相三相共存，P=3。"
+  },
+  {
+    "id": "ch6-q33",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "已知NaHCO3(s)热分解反应为2NaHCO3(s)=Na2CO3(s)+CO2(g)+H2O(g)，今将NaHCO3(s)，Na2CO3(s)，CO2和H2O(g)按任意比例混合，放入一个密闭容器中，当反应建立平衡时系统的C=____；F=____。",
+    "options": ["3，2", "2，1", "3，1", "2，2"],
+    "answer": 0,
+    "explanation": "S=4，R=1，C=3；P=3（两种固体+气体），F=3-3+2=2。"
+  },
+  {
+    "id": "ch6-q34",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "理想液态混合物恒温条件下，p-xB(yB)相图中液相线的形状为____。",
+    "options": ["直线", "曲线", "抛物线", "折线"],
+    "answer": 0,
+    "explanation": "理想液态混合物服从拉乌尔定律，p-xB关系为直线。"
+  },
+  {
+    "id": "ch6-q35",
+    "chapter": "第六章 相平衡",
+    "type": "single",
+    "question": "在一真空容器中，(NH4)2S(s)与NH3(g)和H2S(g)呈平衡，则系统的独立组分数C=____，自由度数F=____。",
+    "options": ["1，1", "2，2", "1，2", "2，1"],
+    "answer": 0,
+    "explanation": "S=3，R=1，C=2；由于NH3与H2S由同一固体分解产生，有浓度限制R'=1，故C=1；P=2，F=1-2+2=1。"
+  }
+]

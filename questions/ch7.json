@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ch7-q1",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "标准氢电极是",
+    "options": ["H+(aH+=10^-7)│H2(g，pθ)│Pt", "OH-(aOH-=10^-7)│H2(g，pθ)│Pt", "OH-(aOH-=1)│H2(g，pθ)│Pt", "H+(aH+=1)│H2(g，pθ)│Pt"],
+    "answer": 3,
+    "explanation": "标准氢电极：H+活度为1，H2分压为标准压力pθ，镀铂黑的铂电极，故为H+(a=1)│H2(g,pθ)│Pt。"
+  },
+  {
+    "id": "ch7-q2",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "法拉第于1833年根据大量实验事实总结出了著名的法拉第电解定律，它说明的问题是",
+    "options": ["通过电解池的电流与超电势之间的关系", "通过电解池的电量与发生电极反应的物质的量之间的关系", "通过电解池的电流与电势之间的关系", "电解时电极上析出物质的量与电极面积的关系"],
+    "answer": 1,
+    "explanation": "法拉第定律：通过电解池的电量与发生电极反应的物质的量成正比。"
+  },
+  {
+    "id": "ch7-q3",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "离子独立运动定律适用于",
+    "options": ["弱电解质溶液", "理想稀溶液", "无限稀电解质溶液", "强电解质溶液"],
+    "answer": 2,
+    "explanation": "离子独立运动定律适用于无限稀释的电解质溶液。"
+  },
+  {
+    "id": "ch7-q4",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "无限稀释的CaCl2溶液摩尔电导率Λm与其离子的摩尔电导率的关系为",
+    "options": ["Λm(CaCl2)=1/2Λm(Ca2+) + Λm(Cl-)", "Λm(CaCl2)=Λm(Ca2+) + 2Λm(Cl-)", "Λm(CaCl2)=2Λm(Ca2+) + Λm(Cl-)", "Λm(CaCl2)=Λm(Ca2+) + Λm(Cl-)"],
+    "answer": 1,
+    "explanation": "CaCl2解离为Ca2+和2Cl-，Λm(CaCl2)=Λm(Ca2+)+2Λm(Cl-)。"
+  },
+  {
+    "id": "ch7-q5",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "0.001 mol·kg-1 K3[Fe(CN)6]水溶液的离子强度为",
+    "options": ["5.0×10^-3 mol·kg-1", "6.0×10^-3 mol·kg-1", "4.5×10^-3 mol·kg-1", "3.0×10^-3 mol·kg-1"],
+    "answer": 1,
+    "explanation": "K3[Fe(CN)6]解离为3K+和[Fe(CN)6]3-，I=1/2[3×0.001×1^2+0.001×3^2]=1/2(0.003+0.009)=0.006=6.0×10^-3。"
+  },
+  {
+    "id": "ch7-q6",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "原电池在等温等压可逆的条件下放电时，其在过程中与环境交换的热量为",
+    "options": ["TΔS", "零", "ΔG", "ΔH"],
+    "answer": 0,
+    "explanation": "可逆电池放电：Qr = TΔS。"
+  },
+  {
+    "id": "ch7-q7",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "描述电极上通过的电量与已发生电极反应的物质的量之间的关系的是",
+    "options": ["能斯特定律", "法拉第定律", "欧姆定律", "离子独立运动定律"],
+    "answer": 1,
+    "explanation": "法拉第定律描述电量与电极反应物质的量的关系。"
+  },
+  {
+    "id": "ch7-q8",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "电极反应为① Sn4+ + 4e → Sn电极电势为E1；② Sn2+ + 2e → Sn电极电势为E2；③ Sn4+ + 2e → Sn2+电极电势为E3，则E1，E2，E3的关系为",
+    "options": ["E3 = E1 - 2E2", "E3 = 2E1 - E2", "E3 = E1 - E2", "E3 = E1 + E2"],
+    "answer": 1,
+    "explanation": "由热力学循环：4E1 = 2E2 + 2E3，解得 E3 = 2E1 - E2。"
+  },
+  {
+    "id": "ch7-q9",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "用同一电导池测定浓度为0.01和0.1 mol·dm-3的同一电解质溶液的电阻，前者是后者的10倍，则两种浓度溶液的摩尔电导率之比为",
+    "options": ["3:1", "2:1", "1:1", "1:2"],
+    "answer": 2,
+    "explanation": "同一电导池κ与R成反比，R1=10R2 则κ1=κ2/10；Λm=κ/c，Λm1/Λm2=(κ1/c1)/(κ2/c2)=(1/10)×(0.1/0.01)=1，即1:1。"
+  },
+  {
+    "id": "ch7-q10",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "浓度为bB的FeCl3溶液，其离子强度可以表示为",
+    "options": ["9bB", "6bB", "4bB", "12bB"],
+    "answer": 1,
+    "explanation": "FeCl3解离为Fe3+和3Cl-，I=1/2[bB×3^2+3bB×1^2]=1/2(9bB+3bB)=6bB。"
+  },
+  {
+    "id": "ch7-q11",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "为了测定电极的电极电势，需将待测电极与标准氢电极组成电池，这个电池的电动势就是待测电极电势的数值。按照目前惯用的电池符号书写方式和IUPAC对电极电势符号的规定，待测电池符号应是",
+    "options": ["(-)待测电极‖标准氢电极(+)", "(+)待测电极‖标准氢电极(-)", "(-)标准氢电极‖待测电极(+)", "(+)标准氢电极‖待测电极(-)"],
+    "answer": 2,
+    "explanation": "IUPAC规定：标准氢电极作负极（左边），待测电极作正极（右边）。"
+  },
+  {
+    "id": "ch7-q12",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "用铜作电极电解硫酸铜稀溶液，其阴极区，阳极区中溶液变色的情况分别为",
+    "options": ["变浅，加深", "加深，变浅", "变浅，不变", "不变，不变"],
+    "answer": 0,
+    "explanation": "阴极Cu2+析出，浓度降低变浅；阳极铜溶解生成Cu2+，浓度升高加深。"
+  },
+  {
+    "id": "ch7-q13",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "采用对消法测定电池电动势时，需要选用一个标准电池。这种标准电池所具备的最基本条件是",
+    "options": ["高度可逆，电动势温度系数小，稳定", "电池可逆，电势具有热力学意义", "电动势精确已知，与测量温度无关", "电极反应的交换电流密度很大，可逆性大"],
+    "answer": 0,
+    "explanation": "标准电池要求高度可逆、电动势温度系数小、稳定。"
+  },
+  {
+    "id": "ch7-q14",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "电化学测量中常用KCl饱和溶液做盐桥，是因为",
+    "options": ["温度对KCl溶液导电性能的影响较小", "K+离子与Cl-离子的化学势接近", "KCl不易与其它物质反应", "K+离子与Cl-离子的运动速度接近"],
+    "answer": 3,
+    "explanation": "K+与Cl-迁移速率接近，液接电势小；且浓度高、导电好。"
+  },
+  {
+    "id": "ch7-q15",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "浓度为1 mol·kg-1的CuSO4浓度的离子强度I1，浓度为1 mol·kg-1的NaCl浓度的离子强度I2，那么I1与I2的关系为",
+    "options": ["I1 = 1/2I2", "I1 = 4I2", "I1 = 2I2", "I1 = I2"],
+    "answer": 1,
+    "explanation": "CuSO4：I=1/2(1×4+1×4)=4；NaCl：I=1/2(1×1+1×1)=1；故I1=4I2。"
+  },
+  {
+    "id": "ch7-q16",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "若下列电解质溶液溶质B的质量摩尔浓度都为0.01mol·kg-1，则离子平均活度因子最小的是",
+    "options": ["CaCl2", "Na2SO4", "KCl", "ZnSO4"],
+    "answer": 3,
+    "explanation": "离子强度越大，γ±越小；ZnSO4为2-2型，离子强度最大，γ±最小。"
+  },
+  {
+    "id": "ch7-q17",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "浓度为bB的FeCl3溶液，其平均离子活度系数为γ±，则其活度aB可以表示为",
+    "options": ["aB = 4γ±^4(bB/bθ)^4", "aB = 4γ±(bB/bθ)", "aB = 27γ±^4(bB/bθ)^4", "aB = 27γ±^4(bB/bθ)"],
+    "answer": 2,
+    "explanation": "FeCl3解离为ν=4，ν+=1，ν-=3，aB=27γ±^4(bB/bθ)^4。"
+  },
+  {
+    "id": "ch7-q18",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "在25℃时电池反应：(1) H2(g)+1/2O2(g)=H2O(l)，Eθ1，Kθ1；(2) 2H2(g)+O2(g)=2H2O(l)，Eθ2，Kθ2；则Eθ1、Eθ2和平衡常数Kθ1、Kθ2的关系为",
+    "options": ["Eθ1≠Eθ2，Kθ1=Kθ2", "Eθ1=Eθ2，Kθ1≠Kθ2", "Eθ1≠Eθ2，Kθ1≠Kθ2", "Eθ1=Eθ2，Kθ1=Kθ2"],
+    "answer": 1,
+    "explanation": "反应(2)=2×反应(1)，Eθ与配比无关，故Eθ1=Eθ2；Kθ2=(Kθ1)^2，故Kθ1≠Kθ2。"
+  },
+  {
+    "id": "ch7-q19",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "298 K时，已知标准电极电势Eθ(Fe3+/Fe2+)=0.771 V。若溶液中c(Fe3+)=0.01 mol·dm-3，c(Fe2+)=0.1 mol·dm-3（活度近似用浓度代替），则该电极的实际电极电势约为",
+    "options": ["0.712 V", "0.653 V", "0.771 V", "0.830 V"],
+    "answer": 0,
+    "explanation": "E = Eθ + 0.0592lg(cFe3+/cFe2+) = 0.771 + 0.0592lg(0.01/0.1) = 0.771 - 0.0592 ≈ 0.712 V。"
+  },
+  {
+    "id": "ch7-q20",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "两串联电解槽甲、乙分别进行电解含有Ag+和Cu2+的溶液，阴极上的反应为：甲槽：Ag+ + e → Ag 乙槽：Cu2+ + 2e → Cu，当甲槽析出Ag的物质的量为0.10 mol时，乙槽析出Cu的物质的量为",
+    "options": ["0.10 mol", "0.05mol", "0.01mol", "0.20 mol"],
+    "answer": 1,
+    "explanation": "串联电量相同，0.10 mol Ag需0.10 mol e，析出Cu为0.05 mol。"
+  },
+  {
+    "id": "ch7-q21",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "在25℃时电池反应H2(g) + ½O2(g) → H2O(l)所对应的电池的标准电动势为Eθ1，则反应2H2O(l) → 2H2(g) + O2(g)所对应的电池的标准电动势为Eθ2是",
+    "options": ["Eθ2 = -2Eθ1", "Eθ2 = Eθ1", "Eθ2 = -Eθ1", "Eθ2 = 2Eθ1"],
+    "answer": 2,
+    "explanation": "正逆反应电动势符号相反、数值相等，Eθ2=-Eθ1。"
+  },
+  {
+    "id": "ch7-q22",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "某电池反应可写成 (1) H2(p1)+Cl2(p2)=2HCl(p3) 或 (2) 1/2H2(p1)+1/2Cl2(p2)=HCl(p3)，这两种不同的表示式算出的电池电动势E、吉布斯函数变ΔrGm的关系是",
+    "options": ["E1=E2，ΔrGm,1=2ΔrGm,2", "E1=E2，ΔrGm,1=(ΔrGm,2)^2", "E1=2E2，ΔrGm,1=2ΔrGm,2", "E1=E2，ΔrGm,1=ΔrGm,2"],
+    "answer": 0,
+    "explanation": "反应(1)=2×反应(2)，E与配比无关，故E1=E2；ΔrGm与配比有关，ΔrGm,1=2ΔrGm,2。"
+  },
+  {
+    "id": "ch7-q23",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "蓄电池在充电和放电时的反应正好相反，则其充电时正极和负极、阴极和阳极的关系为",
+    "options": ["正负极不变，阴阳极不变", "正负极改变，阴阳极正好相反", "正负极改变，阴阳极不变", "正负极不变，阴阳极正好相反"],
+    "answer": 3,
+    "explanation": "充电时正负极不变（电池正负极固定），但阴阳极与放电时相反。"
+  },
+  {
+    "id": "ch7-q24",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "电解质溶液的离子强度与其浓度的关系为",
+    "options": ["浓度增大，离子强度增大", "浓度不影响离子强度", "浓度增大，离子强度变弱", "随浓度变化，离子强度变化无规律"],
+    "answer": 0,
+    "explanation": "离子强度I=1/2∑bi·zi^2，浓度增大，I增大。"
+  },
+  {
+    "id": "ch7-q25",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "电解质溶液的摩尔电导率随溶液浓度的增加而",
+    "options": ["先减小后增大", "增大", "先增大后减小", "减小"],
+    "answer": 3,
+    "explanation": "摩尔电导率随浓度增大而减小（离子间相互作用增强）。"
+  },
+  {
+    "id": "ch7-q26",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "在一定温度和较小的浓度情况下，增大强电解质溶液的浓度，则溶液的电导率κ与摩尔电导Λm变化",
+    "options": ["κ减少，Λm增大", "κ增大，Λm增大", "κ增大，Λm减少", "κ减少，Λm减少"],
+    "answer": 2,
+    "explanation": "浓度增大，单位体积离子数增多，κ增大；但离子间作用增强，Λm减小。"
+  },
+  {
+    "id": "ch7-q27",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "下列电池中，哪个电池的电动势与Cl-离子的活度无关",
+    "options": ["Zn│ZnCl2(aq)‖KCl(aq)│AgCl(s)│Ag", "Zn│ZnCl2(aq)│Cl2(g)│Pt", "Ag│AgCl(s)│KCl(aq)│Cl2(g)│Pt", "Hg│Hg2Cl2(s)│KCl(aq)‖AgNO3(aq)│Ag"],
+    "answer": 2,
+    "explanation": "C电池总反应为Ag + 1/2Cl2 → AgCl，Cl-在两边抵消，电动势与Cl-活度无关。"
+  },
+  {
+    "id": "ch7-q28",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "设某浓度时CuSO4的摩尔电导率为1.4×10^-2 Ω^-1·m^2·mol^-1，若在该溶液中加入1 m^3的纯水，这时CuSO4的摩尔电导率将",
+    "options": ["无法确定", "增大", "不变", "降低"],
+    "answer": 1,
+    "explanation": "加水稀释，浓度降低，离子间相互作用减弱，Λm增大。"
+  },
+  {
+    "id": "ch7-q29",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "用对消法测定可逆电池的电动势时，主要为了",
+    "options": ["简便易行", "消除电极上的副反应", "在可逆情况下测定电池电动势", "减少标准电池的损耗"],
+    "answer": 2,
+    "explanation": "对消法使电池在几乎无电流（可逆）条件下测定电动势。"
+  },
+  {
+    "id": "ch7-q30",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "某化学反应在300K，pθ下进行，放热40 kJ·mol-1，若在相同条件下通过可逆电池来完成，吸热25 kJ·mol-1，则反应体系可能做的最大非体积功为",
+    "options": ["15kJ·mol-1", "-65kJ·mol-1", "-15kJ·mol-1", "65kJ·mol-1"],
+    "answer": 1,
+    "explanation": "ΔH=-40，可逆电池Qr=25=TΔS，ΔG=ΔH-TΔS=-40-25=-65 kJ·mol-1，最大非体积功W'max=ΔG=-65 kJ·mol-1。"
+  },
+  {
+    "id": "ch7-q31",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "在KOH水溶液中进行水的电解，当析出2mol氢气时，需要通过的电量是____库。",
+    "options": ["386000", "385940", "193000", "772000"],
+    "answer": 0,
+    "explanation": "2H2O+2e→H2+2OH-，2 mol H2需4 mol e，Q=4×96500=386000 C。"
+  },
+  {
+    "id": "ch7-q32",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "用铜电极电解 CuCl2的水溶液，在阳极上会发生的电极反应（z=2）为____",
+    "options": ["Cu → Cu2+ + 2e-", "2Cl- → Cl2 + 2e-", "2H2O → O2 + 4H+ + 4e-", "Cu2+ + 2e- → Cu"],
+    "answer": 0,
+    "explanation": "铜作阳极，阳极发生氧化反应，铜溶解：Cu → Cu2+ + 2e-。"
+  },
+  {
+    "id": "ch7-q33",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "已知标准压力下，25℃时电池反应 H2(g) + ½O2(g) = H2O(l) 的ΔrGmθ = -237 kJ/mol，则反应进度为2mol时，该原电池所能做的最大电功W' =____kJ。",
+    "options": ["-474", "474", "-237", "237"],
+    "answer": 0,
+    "explanation": "W'max = ΔrG = 2×(-237) = -474 kJ（体系对外做功为负值，按答案填-474）。"
+  },
+  {
+    "id": "ch7-q34",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "测得25℃时某浓度为0.02 mol/L的KCl溶液的电导率为0.2765 S·m-1，则该溶液的摩尔电导率Λm=____S·m^2·mol-1。（保留三位有效数字）",
+    "options": ["0.0138", "0.014", "0.138", "0.00138"],
+    "answer": 0,
+    "explanation": "Λm=κ/c=0.2765/(0.02×1000)=0.0138 S·m^2·mol-1。"
+  },
+  {
+    "id": "ch7-q35",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "在10 mL 1 mol·L-1 KOH溶液中加入10 mL水，其电导率将____，摩尔电导率将____(填入增加、减小、不能确定)。",
+    "options": ["减小，增加", "增加，减小", "减小，减小", "增加，增加"],
+    "answer": 0,
+    "explanation": "稀释后单位体积离子数减少，κ减小；离子间作用减弱，Λm增加。"
+  },
+  {
+    "id": "ch7-q36",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "在双液电池中不同电解质溶液间或不同浓度的同种电解质溶液的接界处存在____电势，通常采用加____的方法来减少或消除。",
+    "options": ["液体接界，盐桥", "接触，盐桥", "液体接界，导线", "扩散，琼脂"],
+    "answer": 0,
+    "explanation": "液接电势，加盐桥减少或消除。"
+  },
+  {
+    "id": "ch7-q37",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "已知电极反应(1) Cu2+ + 2e- → Cu，E1θ=0.34V；(2) Cu2+ + e- → Cu+，E2θ=0.167V，则 Cu+ + e- → Cu 的标准电极电势E3θ为 ____V。",
+    "options": ["0.513", "0.173", "0.507", "0.340"],
+    "answer": 0,
+    "explanation": "由2E1θ = E2θ + E3θ，得E3θ = 2×0.34 - 0.167 = 0.513 V。"
+  },
+  {
+    "id": "ch7-q38",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "298 K时，已知标准电极电势Eθ(Cu2+/Cu)=0.340 V。当溶液中c(Cu2+)=0.001 mol·dm-3时，该电极的电极电势为 ____V（活度近似用浓度代替，结果保留三位有效数字）。",
+    "options": ["0.251", "0.340", "0.429", "0.311"],
+    "answer": 0,
+    "explanation": "E=Eθ+0.0592/2 lg(0.001)=0.340-0.0888=0.251 V。"
+  },
+  {
+    "id": "ch7-q39",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "已知标准电极电势Eθ(H+|H2)=0 V，Eθ(Zn2+|Zn)=-0.763 V，由这两个电极组成原电池时，电池的标准电动势Eθ(电池)=____V。",
+    "options": ["0.763", "-0.763", "0", "1.526"],
+    "answer": 0,
+    "explanation": "Eθ(电池)=Eθ(+) - Eθ(-) = 0 - (-0.763) = 0.763 V。"
+  },
+  {
+    "id": "ch7-q40",
+    "chapter": "第七章 电化学",
+    "type": "single",
+    "question": "已知25℃时Λm∞(HCl)=0.0426 S·m^2·mol-1，Λm∞(NaOH)=0.0248 S·m^2·mol-1，Λm∞(NaCl)=0.0126 S·m^2·mol-1，计算25℃时Λm∞(H2O)=____S·m^2·mol-1。",
+    "options": ["0.0548", "0.0300", "0.0800", "0.0180"],
+    "answer": 0,
+    "explanation": "Λm∞(H2O)=Λm∞(HCl)+Λm∞(NaOH)-Λm∞(NaCl)=0.0426+0.0248-0.0126=0.0548 S·m^2·mol-1。"
+  }
+]
