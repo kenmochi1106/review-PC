@@ -74,37 +74,33 @@
   {
     "id": "ch1-q9",
     "chapter": "第一章 气体的pVT关系",
-    "type": "single",
+    "type": "fill",
     "question": "温度升高，则纯液体的饱和蒸汽压____。(填增大、减小、不变或不确定)",
-    "options": ["增大", "减小", "不变", "不确定"],
-    "answer": 0,
+    "answer": "增大",
     "explanation": "纯液体的饱和蒸气压随温度升高而增大。"
   },
   {
     "id": "ch1-q10",
     "chapter": "第一章 气体的pVT关系",
-    "type": "single",
+    "type": "fill",
     "question": "气体能够液化的最高温度称为____。",
-    "options": ["临界温度", "沸点", "熔点", "转化温度"],
-    "answer": 0,
+    "answer": "临界温度",
     "explanation": "气体能够液化的最高温度称为临界温度 Tc。"
   },
   {
     "id": "ch1-q11",
     "chapter": "第一章 气体的pVT关系",
-    "type": "single",
+    "type": "fill",
     "question": "一容器中装有ABC三种理想气体，气体总压为150 kPa，A的分压为40 kPa，B的分压为62 kPa，则C的摩尔分数为____。",
-    "options": ["0.32", "0.28", "0.48", "0.68"],
-    "answer": 0,
+    "answer": "0.32",
     "explanation": "pC = 150 - 40 - 62 = 48 kPa，摩尔分数 = pC/p总 = 48/150 = 0.32。"
   },
   {
     "id": "ch1-q12",
     "chapter": "第一章 气体的pVT关系",
-    "type": "single",
+    "type": "fill",
     "question": "在一刚性密闭容器中装有ABC三种理想气体，升高温度，则A气体的分压____。(填增大、减小、不变或不确定)",
-    "options": ["增大", "减小", "不变", "不确定"],
-    "answer": 0,
+    "answer": "增大",
     "explanation": "刚性密闭容器体积不变，温度升高，pA = nA·RT/V 随T增大而增大。"
   }
 ]
