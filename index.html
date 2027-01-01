@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>期末复习 · 分章抽题 & 错题库</title>
+<title>物理化学复习 · 分章抽题 & 错题库</title>
 <style>
 *{box-sizing:border-box;font-family:system-ui,'Segoe UI',Roboto,'Helvetica Neue',sans-serif;}
 body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-height:100vh;padding:24px 16px;display:flex;justify-content:center;}
@@ -30,6 +30,12 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
 .option input[type=radio]{margin-top:3px;accent-color:#3b82f6;width:18px;height:18px;flex-shrink:0;cursor:pointer;}
 .option label{cursor:pointer;flex:1;display:flex;flex-direction:column;gap:8px;}
 .option-image{max-width:100%;max-height:180px;border-radius:10px;border:1px solid #e2e8f0;display:block;}
+.fill-area{display:flex;flex-direction:column;gap:12px;margin-bottom:20px;}
+.fill-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.fill-row label{font-size:.95rem;color:#334155;font-weight:500;min-width:60px;}
+.fill-row input{flex:1;min-width:180px;padding:12px 16px;border:1.5px solid #cbd5e1;border-radius:14px;font-size:1rem;color:#1e293b;background:#f8fafc;outline:none;transition:.15s;}
+.fill-row input:focus{border-color:#3b82f6;background:#fff;box-shadow:0 0 0 3px rgba(59,130,246,.15);}
+.fill-row input:disabled{background:#f1f5f9;color:#64748b;}
 .answer-section{margin-top:10px;background:#f0f9ff;border-radius:16px;padding:16px 20px;border-left:6px solid #3b82f6;animation:fadeIn .3s ease;}
 .answer-section.correct{background:#ecfdf5;border-left-color:#10b981;}
 .answer-section.wrong{background:#fef2f2;border-left-color:#ef4444;}
@@ -63,7 +69,7 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
 <body>
 <div class="app">
   <div class="header">
-    <h1>📚 期末复习助手 <span>分章抽题</span></h1>
+    <h1>📚 物理化学复习助手 <span>分章抽题</span></h1>
     <div class="stats">
       <div>📌 题库: <b id="totalCount">0</b></div>
       <div>🎯 本轮: <b id="roundCount">0</b></div>
@@ -114,7 +120,7 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
 
 <script>
 (function(){
-  const WRONG_STORAGE_KEY = 'review_wrong_bank_v1';
+  const WRONG_STORAGE_KEY = 'review_wrong_bank_pch_v1';
 
   let QUESTION_BANK = [];
   let roundQuestions = [];
@@ -190,49 +196,148 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     answeredCurrent = false;
     nextBtn.disabled = true;
 
-    const optionsHtml = q.options.map((opt, idx) => {
-      const letter = String.fromCharCode(65 + idx);
-      let imgHtml = '';
-      if (q.optionImages && q.optionImages[idx]) {
-        imgHtml = `<img src="${q.optionImages[idx]}" class="option-image" alt="选项${letter}图" onerror="this.style.display='none'">`;
-      }
-      return `<div class="option" data-opt-index="${idx}">
-        <input type="radio" name="question-option" value="${idx}" id="opt-${idx}">
-        <label for="opt-${idx}">
-          <span><strong>${letter}.</strong> ${opt}</span>
-          ${imgHtml}
-        </label>
-      </div>`;
-    }).join('');
-
     const chapterBadge = q.chapter ? `<span class="chapter-badge">${q.chapter}</span>` : '';
     const qImg = q.questionImage
       ? `<img src="${q.questionImage}" class="question-image" alt="题干图" onerror="this.style.display='none'">`
       : '';
 
-    questionArea.innerHTML = `
-      <div class="question-text">${chapterBadge} ${q.question}</div>
-      ${qImg}
-      <div class="options">${optionsHtml}</div>
-      <div id="answerFeedbackContainer"></div>
-    `;
-
-    document.querySelectorAll('.option').forEach(div => {
-      div.addEventListener('click', function(e){
-        if(e.target.tagName === 'INPUT') return;
-        const radio = this.querySelector('input[type=radio]');
-        if(radio){ radio.checked = true; radio.dispatchEvent(new Event('change',{bubbles:true})); }
+    if (q.type === 'fill') {
+      const answers = Array.isArray(q.answer) ? q.answer : [q.answer];
+      const fillRows = answers.map((_, idx) => `
+        <div class="fill-row">
+          <label>第${idx+1}空</label>
+          <input type="text" class="fill-input" data-idx="${idx}" placeholder="输入答案" autocomplete="off">
+        </div>
+      `).join('');
+      questionArea.innerHTML = `
+        <div class="question-text">${chapterBadge} ${q.question}</div>
+        ${qImg}
+        <div class="fill-area">${fillRows}</div>
+        <div style="margin-bottom:16px;">
+          <button class="btn btn-primary" id="fillSubmitBtn">提交答案</button>
+        </div>
+        <div id="answerFeedbackContainer"></div>
+      `;
+      const submitBtn = $('fillSubmitBtn');
+      const inputs = document.querySelectorAll('.fill-input');
+      submitBtn.addEventListener('click', () => {
+        const userAnswers = Array.from(inputs).map(i => i.value.trim());
+        submitFillAnswer(userAnswers, q);
       });
-    });
-
-    document.querySelectorAll('input[name=question-option]').forEach(radio => {
-      radio.addEventListener('change', function(){
-        if(answeredCurrent) return;
-        if(this.checked) submitAnswer(parseInt(this.value,10), q);
+      inputs.forEach(inp => {
+        inp.addEventListener('keydown', e => {
+          if (e.key === 'Enter') { e.preventDefault(); submitBtn.click(); }
+        });
       });
-    });
+    } else {
+      const optionsHtml = q.options.map((opt, idx) => {
+        const letter = String.fromCharCode(65 + idx);
+        let imgHtml = '';
+        if (q.optionImages && q.optionImages[idx]) {
+          imgHtml = `<img src="${q.optionImages[idx]}" class="option-image" alt="选项${letter}图" onerror="this.style.display='none'">`;
+        }
+        return `<div class="option" data-opt-index="${idx}">
+          <input type="radio" name="question-option" value="${idx}" id="opt-${idx}">
+          <label for="opt-${idx}">
+            <span><strong>${letter}.</strong> ${opt}</span>
+            ${imgHtml}
+          </label>
+        </div>`;
+      }).join('');
+
+      questionArea.innerHTML = `
+        <div class="question-text">${chapterBadge} ${q.question}</div>
+        ${qImg}
+        <div class="options">${optionsHtml}</div>
+        <div id="answerFeedbackContainer"></div>
+      `;
+
+      document.querySelectorAll('.option').forEach(div => {
+        div.addEventListener('click', function(e){
+          if(e.target.tagName === 'INPUT') return;
+          const radio = this.querySelector('input[type=radio]');
+          if(radio){ radio.checked = true; radio.dispatchEvent(new Event('change',{bubbles:true})); }
+        });
+      });
+
+      document.querySelectorAll('input[name=question-option]').forEach(radio => {
+        radio.addEventListener('change', function(){
+          if(answeredCurrent) return;
+          if(this.checked) submitAnswer(parseInt(this.value,10), q);
+        });
+      });
+    }
 
     updateStats();
+  }
+
+  // ========== 宽松填空比对 ==========
+  function normalizeFill(s){
+    return String(s).trim().toLowerCase()
+      .replace(/\s+/g,'')
+      .replace(/[（）()]/g,'')
+      .replace(/[×*]/g,'x')
+      .replace(/[⋅·]/g,'')
+      .replace(/[＋+]/g,'+')
+      .replace(/[－-]/g,'-')
+      .replace(/[＝=]/g,'=')
+      .replace(/²/g,'2').replace(/³/g,'3')
+      .replace(/⁻/g,'-');
+  }
+
+  function extractNumbers(s){
+    const str = String(s).replace(/[²]/g,'2').replace(/[³]/g,'3');
+    const matches = str.match(/\d+(?:\.\d+)?/g);
+    return matches || [];
+  }
+
+  function fillAnswerMatch(user, correct){
+    const u = normalizeFill(user);
+    const c = normalizeFill(correct);
+    if (!u) return false;
+    if (u === c) return true;
+    if (u.length >= 2 && c.length >= 2 && (u.includes(c) || c.includes(u))) return true;
+    const cNums = extractNumbers(correct);
+    if (cNums.length > 0) {
+      const uNums = extractNumbers(user);
+      if (cNums.every(n => uNums.includes(n))) return true;
+    }
+    return false;
+  }
+
+  function submitFillAnswer(userAnswers, q){
+    if(answeredCurrent) return;
+    answeredCurrent = true;
+
+    const correctAnswers = Array.isArray(q.answer) ? q.answer : [q.answer];
+    const inputs = document.querySelectorAll('.fill-input');
+    inputs.forEach(inp => { inp.disabled = true; });
+
+    let allCorrect = true;
+    const resultLines = [];
+    correctAnswers.forEach((ans, idx) => {
+      const ok = fillAnswerMatch(userAnswers[idx], ans);
+      if (!ok) allCorrect = false;
+      resultLines.push(`第${idx+1}空：你的答案「${userAnswers[idx] || '（空）'}」 ${ok ? '✅' : '❌ 正确答案「' + ans + '」'}`);
+    });
+
+    const fb = $('answerFeedbackContainer');
+    if (allCorrect) {
+      fb.innerHTML = `<div class="answer-section correct">
+        <div class="feedback correct">✅ 回答正确！</div>
+        <div class="explanation"><b>解析：</b>${q.explanation || '暂无解析'}</div>
+      </div>`;
+    } else {
+      fb.innerHTML = `<div class="answer-section wrong">
+        <div class="feedback wrong">❌ 回答错误</div>
+        <div class="explanation">${resultLines.join('<br>')}<br><b>解析：</b>${q.explanation || '暂无解析'}</div>
+      </div>`;
+      addToWrongBank(q, userAnswers.join(' | '));
+    }
+
+    nextBtn.disabled = false;
+    updateStats();
+    renderWrongBank();
   }
 
   function submitAnswer(selectedIndex, q){
@@ -260,7 +365,7 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
         <div class="feedback wrong">❌ 回答错误。正确答案是 ${correctLetter} (${q.options[q.answer]})</div>
         <div class="explanation"><b>解析：</b>${q.explanation || '暂无解析'}</div>
       </div>`;
-      addToWrongBank(q, selectedIndex);
+      addToWrongBank(q, selectedLetter);
     }
 
     nextBtn.disabled = false;
@@ -268,14 +373,12 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     renderWrongBank();
   }
 
-  // ========== 错题库 + localStorage 持久化 ==========
+  // ========== 错题库 + localStorage ==========
   function saveWrongBankToStorage(){
     try {
       const arr = Array.from(wrongMap.values());
       localStorage.setItem(WRONG_STORAGE_KEY, JSON.stringify(arr));
-    } catch (e) {
-      console.warn('保存错题库失败:', e);
-    }
+    } catch (e) { console.warn('保存错题库失败:', e); }
   }
 
   function loadWrongBankFromStorage(){
@@ -286,26 +389,22 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
       if (!Array.isArray(arr)) return;
       wrongMap.clear();
       arr.forEach(r => {
-        if (r && r.question && r.question.id) {
-          wrongMap.set(r.question.id, r);
-        }
+        if (r && r.question && r.question.id) wrongMap.set(r.question.id, r);
       });
-    } catch (e) {
-      console.warn('读取错题库失败:', e);
-    }
+    } catch (e) { console.warn('读取错题库失败:', e); }
   }
 
-  function addToWrongBank(question, selectedIndex){
+  function addToWrongBank(question, selected){
     const qId = question.id;
     if(wrongMap.has(qId)){
       const r = wrongMap.get(qId);
       r.wrongCount += 1;
-      r.lastSelected = selectedIndex;
+      r.lastSelected = selected;
     } else {
       wrongMap.set(qId, {
         question: JSON.parse(JSON.stringify(question)),
         wrongCount: 1,
-        lastSelected: selectedIndex
+        lastSelected: selected
       });
     }
     saveWrongBankToStorage();
@@ -322,11 +421,17 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     wrongBankContainer.innerHTML = arr.map(r => {
       const q = r.question;
       const snippet = q.question.length > 36 ? q.question.slice(0,36)+'…' : q.question;
-      const correctLetter = String.fromCharCode(65 + q.answer);
-      const selectedLetter = String.fromCharCode(65 + r.lastSelected);
+      let answerInfo;
+      if (q.type === 'fill') {
+        const correct = Array.isArray(q.answer) ? q.answer.join(' / ') : q.answer;
+        answerInfo = `你的答案: ${r.lastSelected} · 正确答案: ${correct}`;
+      } else {
+        const correctLetter = String.fromCharCode(65 + q.answer);
+        answerInfo = `你的选择: ${r.lastSelected} · 正确答案: ${correctLetter}`;
+      }
       return `<div class="wrong-item">
         <div class="q-snippet">${snippet}
-          <small>你的选择: ${selectedLetter} · 正确答案: ${correctLetter} · 错 ${r.wrongCount} 次</small>
+          <small>${answerInfo} · 错 ${r.wrongCount} 次</small>
         </div>
         <button class="btn-small retry-btn" data-qid="${q.id}">🔁 重做</button>
       </div>`;
@@ -405,7 +510,6 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
   });
   clearWrongBtn.addEventListener('click', clearWrongBank);
 
-  // ========== 启动 ==========
   loadWrongBankFromStorage();
   updateStats();
   renderWrongBank();
