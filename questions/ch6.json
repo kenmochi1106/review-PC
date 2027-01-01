@@ -272,46 +272,81 @@
   {
     "id": "ch6-q31",
     "chapter": "第六章 相平衡",
-    "type": "single",
-    "question": "物质甲与乙可形成最低恒沸混合物，若将任意比例的甲、乙混合液进行常压精馏，最终塔顶馏出的物质是____(填“甲、乙或最低恒沸混合物”)。",
-    "options": ["最低恒沸混合物", "甲", "乙", "不确定"],
-    "answer": 0,
-    "explanation": "最低恒沸混合物沸点最低，精馏塔顶馏出物为最低恒沸混合物。"
+    "type": "fill",
+    "question": "在抽空的容器中放入NH4HCO3(s)，发生反应NH4HCO3(s)=NH3(g)+CO2(g)+H2O(g)且达到平衡，则这个系统的组分数C=____；自由度数F=____。",
+    "answer": ["1", "1"],
+    "explanation": "C=1（三种气体按1:1:1生成，R'=2），P=2，F=1-2+2=1。"
   },
   {
     "id": "ch6-q32",
     "chapter": "第六章 相平衡",
-    "type": "single",
-    "question": "二组分固态完全不互溶的凝聚系统中，低共熔温度下系统共存的相数为____。",
-    "options": ["3", "2", "1", "4"],
-    "answer": 0,
-    "explanation": "低共熔温度下固相A、固相B与低共熔液相三相共存，P=3。"
+    "type": "fill",
+    "question": "二组分凝聚系统冷却过程中，当系统温度降至三相线对应温度时，冷却曲线会出现____(填“转折点”或“平台”)。",
+    "answer": "平台",
+    "explanation": "三相线对应温度时自由度为零，温度保持不变，冷却曲线出现平台。"
   },
   {
     "id": "ch6-q33",
     "chapter": "第六章 相平衡",
-    "type": "single",
-    "question": "已知NaHCO3(s)热分解反应为2NaHCO3(s)=Na2CO3(s)+CO2(g)+H2O(g)，今将NaHCO3(s)，Na2CO3(s)，CO2和H2O(g)按任意比例混合，放入一个密闭容器中，当反应建立平衡时系统的C=____；F=____。",
-    "options": ["3，2", "2，1", "3，1", "2，2"],
-    "answer": 0,
-    "explanation": "S=4，R=1，C=3；P=3（两种固体+气体），F=3-3+2=2。"
+    "type": "fill",
+    "question": "在石灰窖中，若分解反应CaCO3(s)=CaO(s)+CO2(g)已平衡，则系统的物种数S=____，相数P=____，组分数C=____，自由度数F=____。",
+    "answer": ["3", "3", "2", "1"],
+    "explanation": "S=3，P=3（CaCO3、CaO、CO2），R=1，C=S-R=2，F=2-3+2=1。"
   },
   {
     "id": "ch6-q34",
     "chapter": "第六章 相平衡",
-    "type": "single",
-    "question": "理想液态混合物恒温条件下，p-xB(yB)相图中液相线的形状为____。",
-    "options": ["直线", "曲线", "抛物线", "折线"],
-    "answer": 0,
-    "explanation": "理想液态混合物服从拉乌尔定律，p-xB关系为直线。"
+    "type": "fill",
+    "question": "纯水的三相点自由度为____。",
+    "answer": "0",
+    "explanation": "纯水三相点C=1，P=3，F=1-3+2=0。"
   },
   {
     "id": "ch6-q35",
     "chapter": "第六章 相平衡",
-    "type": "single",
+    "type": "fill",
+    "question": "NH4HS(s)和任意量的NH3(g)及H2S(g)达平衡时有C=____，P=____，F=____。",
+    "answer": ["2", "2", "2"],
+    "explanation": "S=3，R=1，C=2，P=2（固+气），F=2-2+2=2。"
+  },
+  {
+    "id": "ch6-q36",
+    "chapter": "第六章 相平衡",
+    "type": "fill",
+    "question": "物质甲与乙可形成最低恒沸混合物，若将任意比例的甲、乙混合液进行常压精馏，最终塔顶馏出的物质是____(填“甲、乙或最低恒沸混合物”)。",
+    "answer": "最低恒沸混合物",
+    "explanation": "最低恒沸混合物沸点最低，精馏塔顶馏出物为最低恒沸混合物。"
+  },
+  {
+    "id": "ch6-q37",
+    "chapter": "第六章 相平衡",
+    "type": "fill",
+    "question": "二组分固态完全不互溶的凝聚系统中，低共熔温度下系统共存的相数为____。",
+    "answer": "3",
+    "explanation": "低共熔温度下固相A、固相B与低共熔液相三相共存，P=3。"
+  },
+  {
+    "id": "ch6-q38",
+    "chapter": "第六章 相平衡",
+    "type": "fill",
+    "question": "已知NaHCO3(s)热分解反应为2NaHCO3(s)=Na2CO3(s)+CO2(g)+H2O(g)，今将NaHCO3(s)，Na2CO3(s)，CO2和H2O(g)按任意比例混合，放入一个密闭容器中，当反应建立平衡时系统的C=____；F=____。",
+    "answer": ["3", "2"],
+    "explanation": "S=4，R=1，C=3；P=3（两种固体+气体），F=3-3+2=2。"
+  },
+  {
+    "id": "ch6-q39",
+    "chapter": "第六章 相平衡",
+    "type": "fill",
+    "question": "理想液态混合物恒温条件下，p-xB(yB)相图中液相线的形状为____。",
+    "answer": "直线",
+    "explanation": "理想液态混合物服从拉乌尔定律，p-xB关系为直线。"
+  },
+  {
+    "id": "ch6-q40",
+    "chapter": "第六章 相平衡",
+    "type": "fill",
     "question": "在一真空容器中，(NH4)2S(s)与NH3(g)和H2S(g)呈平衡，则系统的独立组分数C=____，自由度数F=____。",
-    "options": ["1，1", "2，2", "1，2", "2，1"],
-    "answer": 0,
+    "answer": ["1", "1"],
     "explanation": "S=3，R=1，C=2；由于NH3与H2S由同一固体分解产生，有浓度限制R'=1，故C=1；P=2，F=1-2+2=1。"
   }
 ]
