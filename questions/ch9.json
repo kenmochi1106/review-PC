@@ -227,91 +227,81 @@
   {
     "id": "ch9-q26",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "某反应的活化能为80 kJ/mol，当反应温度由293 K升高到303 K时，其反应速率常数约为原来的____倍（保留整数）。",
-    "options": ["3", "2", "4", "5"],
-    "answer": 0,
+    "answer": "3",
     "explanation": "ln(k2/k1) = (Ea/R)(1/T1 - 1/T2) = (80000/8.314)(1/293 - 1/303) ≈ 1.09，k2/k1 ≈ 3。"
   },
   {
     "id": "ch9-q27",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "反应级数与反应分子数总是相同的反应是____",
-    "options": ["基元反应", "非基元反应", "零级反应", "链反应"],
-    "answer": 0,
+    "answer": "基元反应",
     "explanation": "只有基元反应的反应级数等于反应分子数。"
   },
   {
     "id": "ch9-q28",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "零级反应速率常数k的量纲是：____",
-    "options": ["[浓度]·[时间]^-1", "[时间]^-1", "[浓度]^-1·[时间]^-1", "无量纲"],
-    "answer": 0,
+    "answer": "[浓度]·[时间]^-1",
     "explanation": "零级反应 r = k，k的量纲与反应速率相同，即[浓度]·[时间]^-1。"
   },
   {
     "id": "ch9-q29",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "在化学反应中，加入催化剂可以加快反应速率，主要是因为催化剂参与反应而降低了反应的____，增加活化分子分数，从而增大反应速率常数k。",
-    "options": ["活化能", "指前因子", "反应级数", "反应热"],
-    "answer": 0,
+    "answer": "活化能",
     "explanation": "催化剂降低反应活化能，增大活化分子分数。"
   },
   {
     "id": "ch9-q30",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "反应A→P在温度T时的速率方程为 -dcA/dt = k·cA，则此反应的半衰期为",
-    "options": ["ln2/k", "1/(k·cA)", "cA/(2k)", "k/ln2"],
-    "answer": 0,
+    "answer": "ln2/k",
     "explanation": "该速率方程为一级反应，t1/2 = ln2/k。"
   },
   {
     "id": "ch9-q31",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "某反应的速率常数k=7.0×10^-4 min^-1，初始浓度为0.10 mol·dm^-3，则该反应的半衰期t1/2为____min。",
-    "options": ["9.9×10^2", "990", "9.9×10^-2", "9900"],
-    "answer": 0,
+    "answer": "9.9×10^2",
     "explanation": "k单位min^-1为一级反应，t1/2 = ln2/k = 0.693/(7.0×10^-4) ≈ 990 min = 9.9×10^2 min。"
   },
   {
     "id": "ch9-q32",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "反应A → 2Y为基元反应，则 -dcA/dt = ____。（用表达式表示）",
-    "options": ["k·cA", "k·cA^2", "2k·cA", "k·cY^2"],
-    "answer": 0,
+    "answer": "k·cA",
     "explanation": "基元反应A→2Y，速率方程为 -dcA/dt = k·cA。"
   },
   {
     "id": "ch9-q33",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "平行反应 A → B(1) 和 A → C(2)（B为主产物，C为副产物），已知活化能E1 > E2，____温度（填“升高”，“降低”）对反应(1)有利。",
-    "options": ["升高", "降低", "不变", "不确定"],
-    "answer": 0,
+    "answer": "升高",
     "explanation": "活化能大的反应对温度更敏感，升温更有利于反应(1)。"
   },
   {
     "id": "ch9-q34",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "某一级反应的半衰期为12 min，则36 min后反应物的转化率为____。",
-    "options": ["7/8", "87.5%", "1/8", "3/4"],
-    "answer": 0,
+    "answer": "7/8",
     "explanation": "36 min为3个半衰期，剩余(1/2)^3=1/8，转化率=1-1/8=7/8。"
   },
   {
     "id": "ch9-q35",
     "chapter": "第九章 化学动力学",
-    "type": "single",
+    "type": "fill",
     "question": "60Co广泛用于癌症治疗，其半衰期为5.26 a(年)，则其蜕变速率常数为：____，某医院购得该同位素20 mg，10 a后剩余____mg。",
-    "options": ["k=0.1318 a^-1，5.4 mg", "k=0.1318 a^-1，10.0 mg", "k=5.26 a^-1，5.4 mg", "k=0.1318 a^-1，2.7 mg"],
-    "answer": 0,
+    "answer": ["k=0.1318 a^-1", "5.4"],
     "explanation": "k=ln2/5.26≈0.1318 a^-1；剩余m=20×(1/2)^(10/5.26)≈20×0.268≈5.4 mg。"
   }
 ]
