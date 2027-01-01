@@ -114,6 +114,8 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
 
 <script>
 (function(){
+  const WRONG_STORAGE_KEY = 'review_wrong_bank_v1';
+
   let QUESTION_BANK = [];
   let roundQuestions = [];
   let roundIndex = -1;
@@ -266,6 +268,33 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     renderWrongBank();
   }
 
+  // ========== 错题库 + localStorage 持久化 ==========
+  function saveWrongBankToStorage(){
+    try {
+      const arr = Array.from(wrongMap.values());
+      localStorage.setItem(WRONG_STORAGE_KEY, JSON.stringify(arr));
+    } catch (e) {
+      console.warn('保存错题库失败:', e);
+    }
+  }
+
+  function loadWrongBankFromStorage(){
+    try {
+      const raw = localStorage.getItem(WRONG_STORAGE_KEY);
+      if (!raw) return;
+      const arr = JSON.parse(raw);
+      if (!Array.isArray(arr)) return;
+      wrongMap.clear();
+      arr.forEach(r => {
+        if (r && r.question && r.question.id) {
+          wrongMap.set(r.question.id, r);
+        }
+      });
+    } catch (e) {
+      console.warn('读取错题库失败:', e);
+    }
+  }
+
   function addToWrongBank(question, selectedIndex){
     const qId = question.id;
     if(wrongMap.has(qId)){
@@ -279,6 +308,7 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
         lastSelected: selectedIndex
       });
     }
+    saveWrongBankToStorage();
   }
 
   function renderWrongBank(){
@@ -318,6 +348,7 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     if(wrongMap.size === 0) return;
     if(confirm('确定清空所有错题记录吗？')){
       wrongMap.clear();
+      saveWrongBankToStorage();
       renderWrongBank();
       updateStats();
     }
@@ -374,7 +405,10 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
   });
   clearWrongBtn.addEventListener('click', clearWrongBank);
 
+  // ========== 启动 ==========
+  loadWrongBankFromStorage();
   updateStats();
+  renderWrongBank();
   loadQuestionBank();
 })();
 </script>
