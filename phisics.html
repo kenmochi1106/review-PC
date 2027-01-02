@@ -59,6 +59,8 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
 .wrong-item .q-snippet small{color:#64748b;font-weight:400;display:block;margin-top:4px;}
 .wrong-item .btn-small{background:#fff;border:1px solid #fecaca;border-radius:30px;padding:6px 14px;font-size:.8rem;font-weight:500;color:#b91c1c;cursor:pointer;white-space:nowrap;}
 .wrong-item .btn-small:hover{background:#fee2e2;border-color:#f87171;}
+.wrong-item .btn-del{background:#fff;border:1px solid #cbd5e1;border-radius:30px;padding:6px 12px;font-size:.8rem;font-weight:500;color:#64748b;cursor:pointer;white-space:nowrap;}
+.wrong-item .btn-del:hover{background:#f1f5f9;border-color:#94a3b8;color:#1e293b;}
 .empty-message{text-align:center;color:#94a3b8;padding:30px 16px;font-style:italic;background:#f8fafc;border-radius:16px;}
 .tag{background:#e2e8f0;border-radius:30px;padding:2px 10px;font-size:.75rem;color:#334155;margin-left:6px;}
 .chapter-badge{display:inline-block;background:#e0f2fe;color:#0369a1;font-size:.75rem;padding:2px 10px;border-radius:20px;margin-left:8px;font-weight:500;}
@@ -295,11 +297,8 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     const u = normalizeFill(user);
     const c = normalizeFill(correct);
     if (!u) return false;
-    // 1. 完全一致
     if (u === c) return true;
-    // 2. 互相包含（至少长度≥2，避免太短误判）
     if (u.length >= 2 && c.length >= 2 && (u.includes(c) || c.includes(u))) return true;
-    // 3. 关键数字匹配：正确答案里的数字在用户答案里都出现
     const cNums = extractNumbers(correct);
     if (cNums.length > 0) {
       const uNums = extractNumbers(user);
@@ -413,6 +412,14 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
     saveWrongBankToStorage();
   }
 
+  function deleteFromWrongBank(qId){
+    if(!wrongMap.has(qId)) return;
+    wrongMap.delete(qId);
+    saveWrongBankToStorage();
+    renderWrongBank();
+    updateStats();
+  }
+
   function renderWrongBank(){
     if(wrongMap.size === 0){
       wrongBankContainer.innerHTML = `<div class="empty-message">✨ 还没有错题</div>`;
@@ -432,11 +439,14 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
         const correctLetter = String.fromCharCode(65 + q.answer);
         answerInfo = `你的选择: ${r.lastSelected} · 正确答案: ${correctLetter}`;
       }
-      return `<div class="wrong-item">
+      return `<div class="wrong-item" data-qid="${q.id}">
         <div class="q-snippet">${snippet}
           <small>${answerInfo} · 错 ${r.wrongCount} 次</small>
         </div>
-        <button class="btn-small retry-btn" data-qid="${q.id}">🔁 重做</button>
+        <div style="display:flex;gap:8px;">
+          <button class="btn-small retry-btn" data-qid="${q.id}">🔁 重做</button>
+          <button class="btn-del del-btn" data-qid="${q.id}">🗑 删除</button>
+        </div>
       </div>`;
     }).join('');
     wrongCountSpan.textContent = wrongMap.size;
@@ -448,6 +458,15 @@ body{background:linear-gradient(145deg,#f5f7fa 0%,#e9edf2 100%);margin:0;min-hei
         if(!r) return;
         renderQuestion(r.question);
         window.scrollTo({top:0,behavior:'smooth'});
+      });
+    });
+
+    document.querySelectorAll('.del-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const qid = btn.dataset.qid;
+        const r = wrongMap.get(qid);
+        if(!r) return;
+        if(confirm('确定从错题库删除这道题吗？')) deleteFromWrongBank(qid);
       });
     });
   }
